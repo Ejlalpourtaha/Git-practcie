@@ -1,61 +1,26 @@
-# Personal Book Manager
+# Git-Practice
 
-A simple Python application for managing personal books.
+A Python project for practicing Git and GitHub.
 
 ## Features
 
-- Add multiple books.
-- Display all saved books.
-- Save books in a JSON file.
-- Load saved books when the program starts.
-- Set priority levels for books (High, Medium, Low).
-- Admin Mode for managing the application.
+- Clone repositories.
+- Practice Git commands.
+- Compare Fetch and Pull.
+- Work with branches.
+- Create commits.
+- Push changes to GitHub.
+- Collaborate with other developers.
 
 ## Requirements
 
+- Git
 - Python 3.10 or higher
-- python-dotenv
+- Visual Studio Code
 
 ## Installation
 
-1. Clone the repository:
+Clone the repository:
 
-   git clone YOUR_REPOSITORY_URL
-
-2. Enter the project directory:
-
-   cd personal_book_manager
-
-3. Install required packages:
-
-   python -m pip install -r requirements.txt
-
-4. Create a .env file from .env.example.
-
-5. Set your admin password inside .env:
-
-   BOOK_MANAGER_ADMIN_PASSWORD=your_password
-
-## Usage
-
-Run the application:
-
-    python main.py
-
-Follow the instructions displayed in the terminal to manage your books.
-
-## Data Storage
-
-Books are stored in a JSON file named books.json.
-
-The application loads saved books when it starts.
-
-## Security
-
-- Admin password is stored in the .env file.
-- The .env file should not be uploaded to GitHub.
-- Never share your admin password.
-
-## Latest Update
-
-This project now supports managing books with different priority levels.
+```bash
+git clone YOUR_REPOSITORY_URL
